@@ -1,3 +1,7 @@
+## 1.17.1
+
+- Changed: the Ko-fi tip link (welcome screen, README and CurseForge page) now points to **ko-fi.com/severd8**, the new home for tips. Nothing else changed.
+
 ## 1.17.0
 
 - New: **Hide in battlegrounds** (Layout tab, off by default). Turn it on and TauntMaster hides itself when you enter a battleground and comes back when you leave, so there's nothing to tidy away before PvP. Nameplate marks are off there too. Dungeons, raids and arenas aren't affected. If you zone in or out during a fight, the change happens as soon as the fight ends.

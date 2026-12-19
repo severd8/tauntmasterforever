@@ -6,6 +6,9 @@ local _, ns = ...
 local TM = ns.TM
 
 TM.NEWS = {
+    { version = "1.17.1", date = "2026-12-19", items = {
+        "The Ko-fi tip link is now ko-fi.com/severd8.",
+    } },
     { version = "1.17.0", date = "2026-11-16", items = {
         "Hide in battlegrounds: the bars hide themselves in a battleground and come back when you leave (Layout tab).",
     } },

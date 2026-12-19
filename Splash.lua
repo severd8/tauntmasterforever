@@ -48,7 +48,7 @@ local function BuildText()
 
     add(ORANGE .. "# Support|r")
     add("Found a bug? Report it on GitHub (link on the CurseForge page).")
-    add("Enjoying the addon? Tips on Ko-fi keep it updated: ko-fi.com/tauntmasterforever")
+    add("Enjoying the addon? Tips on Ko-fi keep it updated: ko-fi.com/severd8")
     return table.concat(lines, "\n")
 end
 

@@ -518,6 +518,7 @@ assert(splash and splash.__shown, "splash shown on first login")
 assertEq(TM.db.lastSeenVersion, TM:CurrentNewsVersion(), "version remembered")
 local txt = splash.text:GetText()
 assert(txt:find("Quick start") and txt:find("What's new") and txt:find("/tmf news"), "splash has quick start and news")
+assert(txt:find("ko-fi.com/severd8", 1, true) and not txt:find("ko-fi.com/tauntmasterforever", 1, true), "splash tip link is ko-fi.com/severd8")
 local newsLines = 0
 for _ in txt:gmatch("\n%- |cffffd100v") do newsLines = newsLines + 1 end
 assertEq(newsLines, 6, "six latest changes listed")
